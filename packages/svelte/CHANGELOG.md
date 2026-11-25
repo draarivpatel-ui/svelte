@@ -1,5 +1,11 @@
 # svelte
 
+## 5.59.3
+
+### Patch Changes
+
+- fix: make `svelte/internal/init-operations` a noop on the server ([#19449](https://github.com/sveltejs/svelte/pull/19449))
+
 ## 5.59.2
 
 ### Patch Changes
