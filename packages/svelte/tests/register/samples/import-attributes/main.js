@@ -1,6 +1,8 @@
-import Server from './App.svelte';
-import Client from './App.svelte' with { generate: 'client' };
-import ClientAgain from './App.svelte' with { generate: 'client' };
+// client components touch `window` when they're evaluated, so we use a `.svelte.js` module
+// to check module identity, since there's no DOM here
+import * as Server from './module.svelte.js';
+import * as Client from './module.svelte.js' with { generate: 'client' };
+import * as ClientAgain from './module.svelte.js' with { generate: 'client' };
 import ServerSourceA from './App.svelte' with { as: 'source', generate: 'server' };
 import ServerSourceB from './App.svelte' with { generate: 'server', as: 'source' };
 import client_source from './App.svelte' with { as: 'source' };
